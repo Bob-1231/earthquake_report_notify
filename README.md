@@ -1,4 +1,4 @@
-# Taiwan Earthquake Alerts on LINE
+# Taiwan Earthquake Reports on LINE
 
 Every minute, Cloud Scheduler triggers a Cloud Run service to check the latest earthquake reports from Taiwan’s Central Weather Administration (CWA). The service checks reports for both significant felt earthquakes and local felt earthquakes. When the origin time in either category differs from the time stored in Firestore, the service sends the designated recipient a summary through the LINE Messaging API. If the CWA provides a map, it appears below the summary.
 
